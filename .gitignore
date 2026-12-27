@@ -1,0 +1,12 @@
+bot_data.json
+stats.json
+error.log
+*.log
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.har
